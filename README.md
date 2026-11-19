@@ -159,7 +159,7 @@ If you use MOL-JEPA in your research, please cite:
 ```
 
 ## License
-This repository, including the model, source code, documentation, and associated materials, is licensed under the **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)** License.
+This repository, including the model, source code, documentation, and associated materials, is licensed under the **MIT** License.
 
 You are free to share, copy, redistribute, adapt, and modify this work for **non-commercial purposes**, provided that appropriate credit is given to the original author(s), a link to the license is included, and any changes made are clearly indicated.
 
