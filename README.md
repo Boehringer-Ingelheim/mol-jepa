@@ -162,7 +162,3 @@ If you use MOL-JEPA in your research, please cite:
 This repository, including the model, source code, documentation, and associated materials, is licensed under the **MIT** License.
 
 You are free to share, copy, redistribute, adapt, and modify this work for **non-commercial purposes**, provided that appropriate credit is given to the original author(s), a link to the license is included, and any changes made are clearly indicated.
-
-**Commercial use is not permitted** without prior written permission from the author(s).
-
-For the full license text, see: https://creativecommons.org/licenses/by-nc/4.0/
